@@ -20,6 +20,10 @@ If your code is in a git repository, update your `composer.json` and the file `a
 
 Have a look at the `MapbenderAboutBundle`'s `composer.json` and note that the `require`d name is the same as the one in the `composer.json`.
 
+### Versioning of modules
+
+It is recommended to use proper module versioning. I propose changing major versions if changes are incompatible, and minor versions for bugfixes (more finegrained version control is possible but probably not needed for module versions). Composer can also handle feature branches, specify them as `dev-feature/myfeature`.
+
 ### Bootstrapping a new module
 
 First, create a new git repository. On top level, add a `composer.json`:
