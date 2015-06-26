@@ -4,6 +4,8 @@ This page describes what you need to know about Mapbender modules, including how
 
 In order to better follow the instructions on this page, it's recommended to open up the Github page of this bundle in another browser tab/window and familiarize yourself with its file/directory structure.
 
+You can also have a look at the [MapbenderOL3Bundle](https://github.com/mapbender/mapbender-map-ol3), it's currently very simplistic and might also serve as a good template.
+
 ## What's a Mapbender module?
 
 A Mapbender module is a composer package that provides a Symfony2 bundle and one or more Mapbender elements and/or templates.
@@ -95,7 +97,7 @@ In many cases, you can use something as simple as an empty, hidden `div` element
 
 ## What's all the other stuff in the element?
 
-There are a couple of more things to consider when writing elements, such as how they can be configured nicely in the Mapbender backend, how translations work etc. You can ignore most of that in order to get started.
+There are a couple of more things to consider when writing elements, such as how they can be configured nicely in the Mapbender backend, how translations work etc. You can ignore most of that in order to get started. For an even simpler bundle, have a look at the [MapbenderOL3Bundle](https://github.com/mapbender/mapbender-map-ol3).
 
 ## A bit of advice
 
