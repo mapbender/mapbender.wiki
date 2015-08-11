@@ -17,14 +17,14 @@ In order for a module to be loaded through composer, you can simply put your cod
 If your code is in a git repository, update your `composer.json` and the file `app/config/bundles.yml`:
 
 * add to your `repositories` section: `{ "type": "git", "url": "https://github.com/mapbender/mapbender-about.git" }`
-* add to your `require` section: `"mapbender/about": "1.x"`
+* add to your `require` section: `"mapbender/about": "1.0.x"`
 * to the `bundles.yml` add a line with your bundle class name, like `Mapbender\AboutBundle\MapbenderAboutBundle`
 
 Have a look at the `MapbenderAboutBundle`'s `composer.json` and note that the `require`d name is the same as the one in the `composer.json`.
 
 ### Versioning of modules
 
-It is recommended to use proper module versioning. I propose changing major versions if changes are incompatible, and minor versions for bugfixes (more finegrained version control is possible but probably not needed for module versions). Composer can also handle feature branches, specify them as `dev-feature/myfeature`.
+It is recommended to use proper module versioning. I propose changing major versions if changes are incompatible, minor versions for compatible feature changes, and patch versions for bugfixes. Check http://semver.org/ to learn more. Composer can also handle feature branches, specify them as `dev-feature/myfeature`.
 
 ### Bootstrapping a new module
 
