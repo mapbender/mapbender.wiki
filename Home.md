@@ -10,6 +10,8 @@ Read the [developer documentation](Modules) in order to learn how to write a mod
 
 # Concepts
 
-## [[Reusable Layerset Instances|concepts/reusable_layerinstances]]
+## Reusable Layerset Instances
 
 Concept to achive central administration of Layerset Instances that can be used in many applications.
+
+[Reusable Layerset Instances](concepts/reusable_layerinstances)
