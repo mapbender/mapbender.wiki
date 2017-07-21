@@ -13,3 +13,7 @@ Read the [developer documentation](Modules) in order to learn how to write a mod
 ## [Reusable Layerset Instances](reusable_layerinstances)
 
 Concept to achive central administration of Layerset Instances that can be used in many applications.
+
+## [LDAP](ldap)
+
+Concept to access LDAP directory services within Mapbender (without screenshots).
