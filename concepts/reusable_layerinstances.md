@@ -36,7 +36,7 @@
 </li>
 <li><a href="#org66884bd">2.2. Offene Fragen</a>
 <ul>
-<li><a href="#org88bc7a0">2.2.1. Absicherung? Ist hier noch nicht drin. Muss ergänzt werden.</a></li>
+<li><a href="#org88bc7a0">2.2.1. Absicherung</a></li>
 </ul>
 </li>
 </ul>
