@@ -272,3 +272,16 @@ Ich wäre für eine einfache Lösung, ähnlich in Metador:
 -   Lesen und Schreiben: Man kann eine zentrale LI überschreiben.
 -   Nicht sehen: Man sieht sie gar nicht.
 
+Wir werden das aber wohl auf die Globale Zugriffssteuerungsliste (ACL) mappen müssen:
+
+- Absicherung von zentralen Layerset-Instances als Globale ACL: Wer darf anlegen, editieren, löschen auf den master, etc. Rollen, die wir halt momentan haben.
+- Wir brauchen KEINE Absicherung von einzelnen Layerset-Instanzen. Wer das nur einzelnen Nutzern zugänglich machen will, muss eine Anwendung extra absichern, etc.
+
+
+### Export/Import von Anwendungen mit zentraler LI
+
+Wird nicht unterstützt. Wenn Anwendungen mit zentraler LI exportiert werden, ist die Information verloren. Der Benutzer muss nach dem Import das wieder neu verknüpfen.
+
+### Kopieren einer Anwendung
+
+Wird die zentrale LI unterstützt und auch in der neuen kopierten Anwendung honoriert.
