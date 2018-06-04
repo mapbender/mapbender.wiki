@@ -264,13 +264,7 @@ Zukünftig kann man sich überlegen, auch Layersets wiederzuverwenden. Hier geht
 
 <a id="org88bc7a0"></a>
 
-### Absicherung? Ist hier noch nicht drin. Muss ergänzt werden.
-
-Ich wäre für eine einfache Lösung, ähnlich in Metador:
-
--   Lesen: Man kann eine LI lesen, und in die Anwendung laden, aber nicht überschreiben.
--   Lesen und Schreiben: Man kann eine zentrale LI überschreiben.
--   Nicht sehen: Man sieht sie gar nicht.
+### Absicherung
 
 Wir werden das aber wohl auf die Globale Zugriffssteuerungsliste (ACL) mappen müssen:
 
