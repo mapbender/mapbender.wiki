@@ -3,6 +3,7 @@
 |---|---|
 |mapbender/mapbender|v3.0.8.5-RC1|
 |mapbender/fom|v3.1.10, v3.2.10|
+|mapbender/owsproxy|v3.0.6.5|
 |mapbender/digitizer|v1.1.72|
 |mapbender/coordinates-utility|1.0.7.2|
 |mapbender/data-source|0.1.14|
