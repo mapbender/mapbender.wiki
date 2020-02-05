@@ -28,6 +28,11 @@ Visit as many areas of your system as possible in a browser while monitoring for
 See [Best practices: form types](https://github.com/mapbender/mapbender/wiki/Best-practices:-form-types).  
 See [Best practices: the request object](https://github.com/mapbender/mapbender/wiki/Best-practices:-the-Request-object).
 
+### Security / user access
+The `security.context` service has been deprecated since Symfony 2.4 and is no longer functional on Symfony 3.4. If you need to inspect the current user, replace usages with `security.token_storage`. If you need to check grants, use `security.authorization_checker`.
+
+If you are performing user inspection or grants checks in a controller, neither is necessary. Use the built-in controller methods [`getUser`](https://github.com/symfony/symfony/blob/2.8/src/Symfony/Bundle/FrameworkBundle/Controller/Controller.php#L339) and / or [`isGranted`](https://github.com/symfony/symfony/blob/2.8/src/Symfony/Bundle/FrameworkBundle/Controller/Controller.php#L116) instead.
+
 ## Installing Symfony 3.4 LTS
 ```sh
 bin/composer require --no-update symfony/symfony:~3.4.0
