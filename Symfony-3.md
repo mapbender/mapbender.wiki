@@ -25,7 +25,7 @@ tail -f app/logs/dev.log | grep -iP 'deprecated|warning:' | grep -vP 'The Twig'
 Visit as many areas of your system as possible in a browser while monitoring for new messages. Any message asserting a touched feature will be removed in Symfony 3.0 needs to be resolved. Mapbender core code and its associated packages should not generate any Symfony deprecation messages anymore after updating.
 
 ## Common updating procedures
-See [Best practices: form types](https://github.com/mapbender/mapbender/wiki/Best-practices:-form-types).
+See [Best practices: form types](https://github.com/mapbender/mapbender/wiki/Best-practices:-form-types).  
 See [Best practices: the request object](https://github.com/mapbender/mapbender/wiki/Best-practices:-the-Request-object).
 
 ## Installing Symfony 3.4 LTS
