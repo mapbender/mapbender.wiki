@@ -14,6 +14,7 @@ Note that even though all code shipping directly within Mapbender is compatible,
 
 ## Preparations
 Update at least the packages listed above using `bin/composer update mapbender/mapbender mapbender/fom mapbender/owsproxy mabender/digitizer mapbender/coordinates-utility mapbender/data-source`. You may omit digitizer and coordinates-utility if you do not have them installed.
+The Mapbender packages should now no longer touch any deprecated parts of Symfony, and no warning messages should be logged. Any remaining deprecation messages in the logs should now trace back to project-specific code.
 
 Clear your log and start monitoring for deprecation messages.
 ```sh
@@ -23,8 +24,9 @@ tail -f app/logs/dev.log | grep -iP 'deprecated|warning:' | grep -vP 'The Twig'
 
 Visit as many areas of your system as possible in a browser while monitoring for new messages. Any message asserting a touched feature will be removed in Symfony 3.0 needs to be resolved. Mapbender core code and its associated packages should not generate any Symfony deprecation messages anymore after updating.
 
-## Update any custom project code
+## Common updating procedures
 See [Best practices: form types](https://github.com/mapbender/mapbender/wiki/Best-practices:-form-types).
+See [Best practices: the request object](https://github.com/mapbender/mapbender/wiki/Best-practices:-the-Request-object).
 
 ## Installing Symfony 3.4 LTS
 ```sh
