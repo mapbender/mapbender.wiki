@@ -13,7 +13,7 @@
 Note that even though all code shipping directly within Mapbender is compatible, the configurations on some Mapbender Elements may produce incompatibilites. In particular, SearchRouter carries a free-form configuration of form types that must be retested and [potentially updated](https://github.com/mapbender/mapbender/wiki/Best-practices:-form-types) to work with Symfony 3.x.
 
 ## Preparations
-Update at least the packages listed above using `bin/composer update mapbender/mapbender mapbender/fom mapbender/owsproxy mabender/digitizer mapbender/coordinates-utility mapbender/data-source`. You may omit digitizer and coordinates-utility if you do not have them installed.
+Update at least the packages listed above using `bin/composer update mapbender/mapbender mapbender/fom mapbender/owsproxy mapbender/digitizer mapbender/coordinates-utility mapbender/data-source`. You may omit digitizer and coordinates-utility if you do not have them installed.
 The Mapbender packages should now no longer touch any deprecated parts of Symfony, and no warning messages should be logged. Any remaining deprecation messages in the logs should now trace back to project-specific code.
 
 Clear your log and start monitoring for deprecation messages.
